@@ -1,0 +1,74 @@
+{
+  "engine_version": "0.2.0",
+  "powered_by": "Groq (Free Tier)",
+  "hooks_generated": 1,
+  "results": [
+    {
+      "platform": "youtube_shorts",
+      "hook_style": "retention",
+      "flagged": false,
+      "flag_reason": "",
+      "source_segment": {
+        "start_sec": 1.16,
+        "end_sec": 1.26,
+        "text_preview": "\u092c\u093f\u091f\u0935\u0940\u0928 \u092e\u094b\u0932\u0947\u0938\u094d\u091f\u0947\u0936\u0928 \u090f\u0902\u0921 \u0913\u092a\u094b\u0930\u0930\u094d\u091a\u0941\u0928\u093f\u091f\u0940\u091c\u0964 \u0907\u091f \u092e\u094b\u0938\u094d\u091f\u0932\u0940 \u0915\u092e\u094d\u0938 \u092b\u094d\u0930\u0949\u092e \u092a\u0940\u092a\u0932 \u092f\u0942 \u0928\u094b....",
+        "composite_score": 0.84
+      },
+      "hook_script": "Danger lurks nearby, from people you know, wait",
+      "visual_cues": {
+        "aspect_ratio": "9:16",
+        "duration_seconds": 15,
+        "scenes": [
+          {
+            "scene_number": 1,
+            "start_sec": 0,
+            "end_sec": 3,
+            "shot_type": "text-overlay",
+            "visual_description": "a dark and ominous background",
+            "text_overlay": "Danger lurks nearby",
+            "transition": "cut"
+          },
+          {
+            "scene_number": 2,
+            "start_sec": 3,
+            "end_sec": 10,
+            "shot_type": "b-roll",
+            "visual_description": "a person walking alone in a dimly lit street or a suspicious character lurking in the shadows",
+            "text_overlay": "from people you know",
+            "transition": "zoom-in"
+          },
+          {
+            "scene_number": 3,
+            "start_sec": 10,
+            "end_sec": 15,
+            "shot_type": "close-up",
+            "visual_description": "a clock ticking or a person's uneasy face",
+            "text_overlay": "wait",
+            "transition": "fade"
+          }
+        ],
+        "color_palette": [
+          "#0A0A0A",
+          "#FF4500",
+          "#FFFFFF"
+        ],
+        "font_style": "bold-sans",
+        "audio_cue": "tense"
+      },
+      "quality_metrics": {
+        "composite_segment_score": 0.84,
+        "emotion_score": 0.8,
+        "data_density_score": 0.9,
+        "script_word_count": 8,
+        "reading_time_seconds": 3.2,
+        "visual_cue_density": 3,
+        "estimated_hook_strength": 0.642,
+        "flags": {
+          "over_length": false,
+          "under_length": true,
+          "missing_cues": false
+        }
+      }
+    }
+  ]
+}
