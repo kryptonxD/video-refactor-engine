@@ -1,6 +1,6 @@
 # Video Refactor Engine
 
-Takes a long YouTube video transcript and generates platform-optimized short-form hook scripts — ready for YouTube Shorts or Instagram Reels.
+Takes a long YouTube video transcript and generates platform-optimized short-form hook scripts, ready for YouTube Shorts or Instagram Reels.
 
 ## The Problem
 
@@ -13,9 +13,9 @@ transcript.txt → AI finds best moment → writes hook script → generates vis
 ```
 
 Three-step prompt chain:
-1. **Segment Analysis** — scans the transcript, scores each moment on emotion and data density
-2. **Script Rewrite** — rewrites the top moment as a 15-second hook with platform-specific style
-3. **Visual Cue Generation** — produces scene-by-scene editing instructions as structured JSON
+1. **Segment Analysis** —> scans the transcript, scores each moment on emotion and data density
+2. **Script Rewrite** —> rewrites the top moment as a 15-second hook with platform-specific style
+3. **Visual Cue Generation** —> produces scene-by-scene editing instructions as structured JSON
 
 ## Architecture
 
